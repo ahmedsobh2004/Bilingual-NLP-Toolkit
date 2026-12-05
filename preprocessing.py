@@ -3,6 +3,8 @@ import re
 import nltk
 import spacy
 import pyarabic.araby as araby
+nltk.download("stopwords", quiet=True)
+nltk.download("punkt_tab", quiet=True)
 
 from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
