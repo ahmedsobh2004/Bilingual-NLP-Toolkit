@@ -8,6 +8,10 @@ from nltk.tokenize import word_tokenize
 from nltk.corpus import stopwords
 from nltk.stem import PorterStemmer
 
+# Initialize NLP tools# Download required NLTK datasets
+nltk.download("stopwords", quiet=True)
+nltk.download("punkt_tab", quiet=True)
+
 # Initialize NLP tools
 english_stopwords = set(stopwords.words("english"))
 arabic_stopwords = set(stopwords.words("arabic"))
